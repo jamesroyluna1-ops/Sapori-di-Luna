@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<!-- More Engaging & Optimized Viewport -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+<title>Sapori di Luna</title>
+
+<style>
+
+/* ===== GLOBAL DESIGN ===== */
+
+*{
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+margin:0;
+font-family:'Segoe UI', Arial, sans-serif;
+background:linear-gradient(to right,#f8f5f0,#fff6e6);
+color:#333;
+}
+
+/* ===== LOGO DESIGN ===== */
+
+.logo-container{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:10px;
+color:white;
+font-weight:bold;
+font-size:22px;
+}
+
+.logo-container img{
+width:45px;
+height:45px;
+border-radius:50%;
+border:2px solid white;
+animation:spin 6s linear infinite;
+}
+
+@keyframes spin{
+from{transform:rotate(0deg);}
+to{transform:rotate(360deg);}
+}
+
+/* ===== HEADINGS ===== */
+
+h1,h2{
+text-align:center;
+letter-spacing:1px;
+}
+
+/* ===== NAVIGATION ===== */
+
+nav{
+background:linear-gradient(90deg,#8b0000,#a30000);
+padding:15px;
+text-align:center;
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow:0 4px 15px rgba(0,0,0,0.3);
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-weight:bold;
+font-size:17px;
+transition:0.3s;
+}
+
+nav a:hover{
+opacity:0.6;
+}
+
+/* ===== HERO SECTION ===== */
+
+.hero{
+background:linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55)),
+url("https://images.unsplash.com/photo-1600891964599-f61ba0e24092") center/cover;
+color:white;
+padding:150px 20px;
+text-align:center;
+}
+
+.hero h1{
+font-size:60px;
+}
+
+.hero p{
+font-size:22px;
+}
+
+/* ===== SECTIONS ===== */
+
+section{
+padding:70px 20px;
+}
+
+/* ===== MENU DESIGN ===== */
+
+.menu-container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+}
+
+.menu-item{
+background:white;
+border-radius:18px;
+box-shadow:0 8px 25px rgba(0,0,0,0.1);
+width:260px;
+text-align:center;
+padding-bottom:15px;
+transition:0.3s ease;
+}
+
+.menu-item:hover{
+transform:translateY(-10px) scale(1.03);
+}
+
+.menu-item img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:18px 18px 0 0;
+}
+
+.menu-item h3{
+margin:12px 0 5px;
+}
+
+.price{
+color:#8b0000;
+font-weight:bold;
+font-size:18px;
+}
+
+/* ===== ORDER FORM ===== */
+
+form{
+max-width:500px;
+margin:auto;
+background:white;
+padding:30px;
+border-radius:18px;
+box-shadow:0 8px 25px rgba(0,0,0,0.1);
+}
+
+input,select,textarea{
+width:100%;
+padding:12px;
+margin:8px 0;
+border:1px solid #ccc;
+border-radius:8px;
+}
+
+button{
+background:#8b0000;
+color:white;
+padding:14px;
+border:none;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+width:100%;
+transition:0.3s;
+}
+
+button:hover{
+background:#a30000;
+transform:scale(1.05);
+}
+
+/* ===== FOOTER ===== */
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+font-size:14px;
+}
+
+/* ===== EDUCATIONAL NOTE ===== */
+
+.educational-note{
+position:fixed;
+bottom:15px;
+right:15px;
+background:#8b0000;
+color:white;
+padding:12px 18px;
+border-radius:12px;
+font-size:13px;
+box-shadow:0 4px 15px rgba(0,0,0,0.3);
+opacity:0.95;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION WITH YOUR LOGO LINK -->
+
+<nav>
+<div class="logo-container">
+<!-- ✅ YOUR PROVIDED LINK USED HERE -->
+<img src="https://img.freepik.com/premium-vector/italian-food-logo-name-icon-symbol-vector-italy_526280-402.jpg">
+Sapori di Luna
+</div>
+
+<div style="margin-top:10px;">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#menu">Menu</a>
+<a href="#order">Order</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<!-- HOME -->
+
+<div class="hero" id="home">
+<h1>Sapori di Luna</h1>
+<p>Authentic Italian Flavors Under the Moon</p>
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+<h2>About Us</h2>
+
+<p style="max-width:700px;margin:auto;text-align:center;">
+Welcome to <b>Sapori di Luna</b>, where we serve authentic Italian pasta,
+pizza, and desserts made with premium ingredients.
+Experience Italian tradition with a modern touch.
+</p>
+
+</section>
+
+<!-- MENU -->
+
+<section id="menu">
+<h2>Our Menu</h2>
+
+<div class="menu-container">
+
+<div class="menu-item">
+<img src="https://www.cookingclassy.com/wp-content/uploads/2020/10/spaghetti-carbonara-01.jpg">
+<h3>Spaghetti Carbonara</h3>
+<p class="price">₱280</p>
+</div>
+
+<div class="menu-item">
+<img src="https://www.foodandwine.com/thmb/bOQnIoIFvkiIhR1npsL9I11sNlM=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/virginia-fettuccine-alfredo-FT-RECIPE0425-b5f151f29f7d43f9b8630411792cbe8a.jpeg">
+<h3>Fettuccine Alfredo</h3>
+<p class="price">₱300</p>
+</div>
+
+<div class="menu-item">
+<img src="https://img.freepik.com/free-photo/world-cuisine-with-delicious-food_23-2151890003.jpg">
+<h3>Spaghetti Bolognese</h3>
+<p class="price">₱280</p>
+</div>
+
+<div class="menu-item">
+<img src="https://www.stefanofaita.com/wp-content/uploads/2022/04/pizzamargherita1.jpg">
+<h3>Margherita Pizza</h3>
+<p class="price">₱350</p>
+</div>
+
+<div class="menu-item">
+<img src="https://uk.ooni.com/cdn/shop/articles/FourCheese_Resized.jpg">
+<h3>Four Cheese Pizza</h3>
+<p class="price">₱380</p>
+</div>
+
+<div class="menu-item">
+<img src="https://static01.nyt.com/images/2017/04/05/dining/05COOKING-TIRAMISU1/05COOKING-TIRAMISU1-videoSixteenByNineJumbo1600.jpg">
+<h3>Tiramisu</h3>
+<p class="price">₱180</p>
+</div>
+
+</div>
+</section>
+
+<!-- ORDER -->
+
+<section id="order">
+
+<h2>Order Now</h2>
+
+<form>
+<label>Name</label>
+<input type="text" required>
+
+<label>Email</label>
+<input type="email" required>
+
+<label>Select Menu Item</label>
+<select>
+<option>Spaghetti Carbonara</option>
+<option>Fettuccine Alfredo</option>
+<option>Spaghetti Bolognese</option>
+<option>Margherita Pizza</option>
+<option>Four Cheese Pizza</option>
+<option>Tiramisu</option>
+</select>
+
+<label>Quantity</label>
+<input type="number" min="1" value="1">
+
+<label>Special Request</label>
+<textarea rows="3"></textarea>
+
+<button type="submit">Place Order</button>
+</form>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+<h2>Contact Us</h2>
+
+<p style="text-align:center;">
+📍 Cebu City<br>
+📞 0912-345-6789<br>
+📧 savoridiluna@email.com
+</p>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+<p>© 2026 Sapori di Luna | Italian Restaurant</p>
+</footer>
+
+<!-- EDUCATIONAL NOTE -->
+
+<div class="educational-note">
+⚠ For Educational Purposes Only
+</div>
+
+</body>
+</html>
